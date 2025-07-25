@@ -1,9 +1,13 @@
-# Fedora-Workstation-Setup
-> Things to do after installing fedora workstation
+# Linux Workstation Setup
+> Todo things after installing Linux OS, note that we have two **package manager** used in Linux.
+> 
+> _apt_ = **Advance Package Tool**, primary used by Debian-based such as Ubuntu, Pop_OS, Kali.
+> _dnf_ = **Dandified YUM**, primary used by RPM-based such as RedHat, Fedora, Centos.
 
 ## Updating the System
 - Terminal:
 ```
+sudo dnf update -y
 sudo dnf upgrade --refresh -y
 sudo dnf clean all
 sudo systemctl reboot
@@ -13,6 +17,7 @@ sudo systemctl reboot
 ## Getting System & Hardware Information
 - Terminal:
 ```
+sudo dnf install fastfetch -y
 fastfetch
 ```
 
@@ -35,7 +40,7 @@ sudo chsh $USER
 - Source: [Installing ZSH](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH)
 
 
-### Installing oh my zsh (install git first)
+### Installing oh my zsh (Note: Install git first)
 - Terminal:
 ```
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
