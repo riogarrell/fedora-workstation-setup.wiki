@@ -130,6 +130,10 @@ Redo > Press Ctrl + r
 ```
 sudo extract tar -xvzf ~/Downloads/jdk-17_linux-x64_bin.tar.gz -C /opt/
 ```
+> Note: If permission is denied, ensure you have write access to /opt/
+```
+sudo chown -R $USER /opt/   
+```
 - Set the alternatives for JDK:
 ```
 sudo alternatives --install /usr/bin/java java /opt/jdk-17/bin/java 1
